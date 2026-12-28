@@ -35,4 +35,5 @@ Another tool only where measured faster: search `rg` · HTTP `curl -sS` (`curl.e
 Harness file tools (Read/Edit/Grep) before shell. Name the tool and the reason only when it is not the default.
 **Production MVPs: Go, cgo, C/C++, Rust** (software code is not scripting). Evidence: `AI_Tools_Plan_Master_Index_Lib\reports\LAB_TOOL_BENCH_ALL_20261113.md`.
 Rule: `F:\GitHubDesktop\GitHubCloneFiles\AI_Tools_Plan_Master_Index_Lib\007_AI_DOCS_POLICY.md` SHELL-TOOL-CHOICE-045.
+Local tools before reading files: symbol, callers, callees, findings in scanned repos `xray.cmd query "<name>"` · text `rg` · more: 025 section 0a. Reuse a local tool before making one (007 REUSABLE-TOOLS-051).
 <!-- END A53A1-SCRIPT-MAP -->
