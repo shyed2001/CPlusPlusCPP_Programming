@@ -31,11 +31,11 @@ that global file is missing.
 
 ## The short form — enough to not do damage before you read the canonical files
 
-1. **Tier 0 first.** `graphify` · `cavemem` · `mempalace` · `gitautofleet inspect --path . brief`
+1. **Tier 0 first.** `graphify` · `cavemem` · `gitautofleet inspect --path . brief`
    before any paid model lane. Say what they answered. Re-deriving a local fact in a lane is a defect.
 2. **Stop and ask** before: git mutation · delete, move, rename, archive · install · PATH · package
    manager · MCP, hook, settings or security change · Prime/VPS/runtime · auth or credentials ·
-   outbound messaging · any metered wallet. `--dangerously-skip-permissions` is forbidden in every mode.
+   outbound messaging · any metered wallet. `--dangerously-skip-permissions` is forbidden in every mode, except the 027 section 1.6a case: a delegated lane CLI only, never Claude itself, and only after the owner's permission for that one task.
 3. **Protected files** — never read, echo, index or transmit a match in the registry above. A remote
    lane transmits its whole context.
 4. **Resume by id and/or name, model pinned on every call**, including resumes. No pinned model, no cache.
